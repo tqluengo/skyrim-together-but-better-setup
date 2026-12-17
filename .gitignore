@@ -1,0 +1,17 @@
+# Paquetes y dependencias (no redistribuir por GitHub; Nexus / SKSE)
+mods/*.zip
+mods/*.7z
+*.zip
+*.7z
+
+# Logs locales del instalador
+logs/
+
+# Temporales / IDE
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/

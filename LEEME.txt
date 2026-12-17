@@ -1,0 +1,19 @@
+Skyrim Together But Better - instalador
+=======================================
+
+1. Descomprime este paquete
+2. Doble clic en Install.cmd
+3. Si Windows pide permisos de Administrador (UAC), acepta
+4. Sigue las instrucciones que salen en la consola (el script te guia paso a paso)
+
+Al terminar, arranca con el acceso directo "Skyrim Together But Better"
+del escritorio y conecta a:
+
+  vps-d8130562.vps.ovh.net:10588
+
+Notas breves
+- No uses el boton Play de Steam para el multijugador
+- El instalador ajusta Skyrim.ini (respawn ~3 h): afecta tambien al singleplayer
+- Uninstall.cmd quita Reborn + But Better y restaura el respawn vanilla del Skyrim.ini
+- Si falla algo, envia a los admins el log de la carpeta logs\
+- Puedes volver a ejecutar Install.cmd; solo cambia lo que falte
